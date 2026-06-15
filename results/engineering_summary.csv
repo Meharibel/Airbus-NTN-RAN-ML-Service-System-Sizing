@@ -1,0 +1,12 @@
+Metric,Value,Unit
+Report grid points,8239,points
+Valid workbook grid points,8237,points
+ML dataset rows,11205,rows
+TV aggregate demand,3720,Mbps
+Telemedicine aggregate demand,100,Mbps
+E-Learning aggregate demand,300,Mbps
+Total transponder equivalents,42.891806404092,equivalent 36 MHz transponders
+Active transponders required,43,transponders
+Available dual-polarization spectrum,1600,MHz
+Required end-to-end availability,99.7,percent
+Report peak EIRP,58,dBW

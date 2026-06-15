@@ -1,0 +1,11 @@
+Task,Metric,Value,Unit
+Best MCS,Accuracy,0.997459165154265,fraction
+Resource allocation,Accuracy,1,fraction
+Feasibility risk,Accuracy,0.999274047186933,fraction
+RequiredFadeMargin_dB,RMSE,0.00484723658546201,dB
+RequiredEIRP_dBW,RMSE,0.0122432290368689,dB
+PredictedCapacity_Mbps,RMSE,0.00126446251142085,Mbps
+RequiredTransponderEquivalent,RMSE,0.000429163396718401,transponder equivalents
+TotalCNI_dB,RMSE,0.00514787043199858,dB
+LinkMargin_dB,RMSE,0.00942833162521711,dB
+Availability_percent,RMSE,0.00409393680846037,percent

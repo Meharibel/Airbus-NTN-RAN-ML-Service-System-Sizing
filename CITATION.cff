@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite this repository."
+title: "East Africa Broadcast Satellite System Sizing with ML"
+type: software
+authors:
+  - family-names: "Belay"
+    given-names: "Mehari"
+repository-code: "https://github.com/Meharibel/Airbus-NTN-RAN-ML-Service-System-Sizing"
+keywords:
+  - satellite communications
+  - DVB-S2
+  - NTN
+  - AI-RAN
+  - machine learning
+  - link budget
+  - East Africa
